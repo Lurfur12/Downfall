@@ -1,5 +1,5 @@
 {
-  "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.0-0.char": "[sine]My flames broke my bindings…[/sine]",
+  "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.0-0.char": "[sine]The flames singed my bindings…[/sine]",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.0-0.next": "Whisper",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.0-1.ancient": "Stop scorching my walls, spirit!",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.0-1.next": "Whisper",
@@ -57,7 +57,7 @@
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-1.next": "Whisper",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-2.char": "[sine]One fell… the other… kept casting… casting…[/sine]",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-2.next": "Whisper",
-  "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-3.ancient": "Until her last breath. Be bound again, Watcher!",
+  "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-3.ancient": "Until her last breath. Stay bound, Watcher!",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.6-attack": "Both",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.7-0.char": "[sine]Crushing… crushing… the young one… alone… the hammer… too heavy…[/sine]",
   "THE_ARCHITECT.talk.HEXAGHOST-HEXAGHOST.7-0.next": "Whisper",
